@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavya Patil - Resume</title>
+<style>
+    :root {
+        --bg-color: #1e1e24;
+        --accent-color: #20c997;
+        --text-main: #f5f5f5;
+        --text-muted: #aaaaaa;
+        --card-bg: #2b2b36;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        margin: 0;
+        padding: 0;
+    }
+    .page {
+        max-width: 900px;
+        margin: 20px auto;
+        background-color: var(--card-bg);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .header {
+        background-color: var(--bg-color);
+        position: relative;
+        padding: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 5px solid var(--accent-color);
+    }
+    .header::before {
+        content: "";
+        position: absolute;
+        top: 0; right: 0; bottom: 0; left: 50%;
+        background-color: var(--accent-color);
+        clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+        z-index: 1;
+    }
+    .header-content { position: relative; z-index: 2; width: 100%; display: flex; justify-content: space-between; align-items: center;}
+    .header h1 { margin: 0; font-size: 3em; color: var(--text-main); line-height: 1.1; }
+    .header .contact { text-align: right; color: var(--bg-color); font-weight: 600; font-size: 0.9em; line-height: 1.6; }
+    
+    .grid { display: flex; padding: 30px; gap: 30px; }
+    .col-left { width: 40%; }
+    .col-right { width: 60%; }
+    
+    h2 {
+        color: var(--accent-color);
+        font-size: 1.1em;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 1px solid #444;
+        padding-bottom: 5px;
+        margin-top: 0;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    p, li { font-size: 0.9em; line-height: 1.6; color: #cccccc; }
+    ul { padding-left: 20px; margin-top: 5px; }
+    li { margin-bottom: 8px; }
+    
+    .section { margin-bottom: 35px; }
+    .job-title { font-weight: 700; color: var(--text-main); margin: 0; font-size: 1.05em; }
+    .job-meta { font-size: 0.8em; color: var(--text-muted); margin-bottom: 10px; display: block; font-weight: 600; letter-spacing: 0.5px;}
+    
+    .skill-group { margin-bottom: 15px; }
+    .skill-name { font-size: 0.85em; display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .skill-bar { width: 100%; background-color: #444; height: 6px; border-radius: 3px; }
+    .skill-fill { background-color: var(--accent-color); height: 100%; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<div class="page">
+    <div class="header">
+        <div class="header-content">
+            <div>
+                <h1>Kavya<br>Patil</h1>
+            </div>
+            <div class="contact">
+                DOB: 13/09/2009<br>
+                7410147556<br>
+                kavyapatil130909@gmail.com<br>
+                Palghar, Maharashtra
+            </div>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="col-left">
+            <div class="section">
+                <h2>Profile</h2>
+                <p>Aspiring Game Tester and Developer with a strong creative foundation in sketching and character design. Combining an extensive background in gameplay exploration with beginner sound design skills to deeply understand and improve player experiences. Seeking to leverage observational skills and gaming passion in a professional testing or development environment.</p>
+            </div>
+
+            <div class="section">
+                <h2>Education</h2>
+                <span class="job-meta">CURRENTLY PURSUING | PALGHAR</span>
+                <p class="job-title">Higher Secondary Education (12th Standard)</p>
+                <p>Successfully completed 11th Standard</p>
+            </div>
+
+            <div class="section">
+                <h2>Skills</h2>
+                
+                <div class="skill-group">
+                    <div class="skill-name"><span>Game Testing & Observation</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-name"><span>Character Sketching & Art</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-group">
+                    <div class="skill-name"><span>Sound Design Exploration</span></div>
+                    <div class="skill-bar"><div class="skill-fill" style="width: 50%;"></div></div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Languages</h2>
+                <p><strong>English</strong> (Fluent)<br><strong>Hindi</strong> (Native)<br><strong>Marathi</strong> (Native)</p>
+            </div>
+        </div>
+
+        <div class="col-right">
+            <div class="section">
+                <h2>Projects & Experience</h2>
+                
+                <span class="job-meta">ONGOING | INDEPENDENT STUDY</span>
+                <p class="job-title">Game Mechanics Analysis</p>
+                <ul>
+                    <li>Actively play and analyze a massive variety of game titles across different genres to understand core gameplay loops, user interfaces, and player progression systems.</li>
+                    <li>Deconstruct gaming experiences to identify potential bugs, friction points, and quality-of-life improvements from a tester's perspective.</li>
+                </ul>
+                <br>
+                
+                <span class="job-meta">ONGOING | CREATIVE ENDEAVORS</span>
+                <p class="job-title">Visual Design & Sketching</p>
+                <ul>
+                    <li>Produce a high volume of personal sketches and character concepts, focusing on anatomy, aesthetics, and visual storytelling suitable for game development.</li>
+                    <li>Translate creative ideas into tangible visual art, maintaining a consistent dedication to improving artistic technique.</li>
+                </ul>
+                <br>
+                
+                <span class="job-meta">ONGOING | INDEPENDENT STUDY</span>
+                <p class="job-title">Audio & Sound Design Basics</p>
+                <ul>
+                    <li>Exploring the foundational elements of sound design, experimenting with audio creation to understand how soundscapes enhance immersion within interactive media.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
